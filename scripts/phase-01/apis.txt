@@ -1,0 +1,17 @@
+# APIs required in every environment project across all phases. Enabled up front so later phases do not stall.
+# Keep in step with required_apis in terraform/phase-01/variables.tf.
+# Phase 1: projects, IAM, custom roles, service accounts
+serviceusage.googleapis.com
+cloudresourcemanager.googleapis.com
+iam.googleapis.com
+iamcredentials.googleapis.com
+logging.googleapis.com
+# Phase 2: resources the conditions protect (bucket prefixes, Cloud SQL connect)
+storage.googleapis.com
+sqladmin.googleapis.com
+# Phase 4: gcloud asset analyze-iam-policy and Policy Analyzer
+cloudasset.googleapis.com
+policyanalyzer.googleapis.com
+# Phase 5 and stretch: over-privilege recommendations, keyless GitHub Actions auth
+recommender.googleapis.com
+sts.googleapis.com

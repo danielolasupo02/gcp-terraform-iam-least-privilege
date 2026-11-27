@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (gitignored) and fill in. create-projects.sh writes this for you.
+environments = {
+  dev     = "fintech-iam-dev-XXXX"
+  staging = "fintech-iam-staging-XXXX"
+  prod    = "fintech-iam-prod-XXXX"
+}
+region = "us-central1"

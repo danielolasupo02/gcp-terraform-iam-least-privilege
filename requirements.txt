@@ -1,0 +1,2 @@
+google-auth>=2.30
+google-cloud-resource-manager>=1.12
